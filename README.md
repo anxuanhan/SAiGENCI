@@ -1,2 +1,2 @@
 # SAiGENCI
-all code in the github
+all code in the HPC
